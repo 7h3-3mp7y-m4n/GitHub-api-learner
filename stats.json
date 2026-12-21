@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T23:12:46.148426969Z",
+  "generated_at": "2026-12-21T04:36:51.777552211Z",
   "repo": "urunc-dev/urunc",
-  "overall_health": 98,
+  "overall_health": 98.25,
   "workflows": [
     {
       "name": "add-git-trailers",
@@ -1945,9 +1945,9 @@
       "critical": true,
       "required": false,
       "total_runs": 20,
-      "failed_runs": 2,
-      "failure_rate": 10,
-      "avg_duration_secs": 1675.5,
+      "failed_runs": 1,
+      "failure_rate": 5,
+      "avg_duration_secs": 1684.8,
       "weather_history": [
         "success",
         "success",
@@ -1958,116 +1958,226 @@
         "success"
       ],
       "last_run": {
-        "id": 50559232230,
+        "id": 50701345860,
         "name": "urunc CI (nightly)",
         "status": "completed",
         "conclusion": "success",
-        "run_number": 428,
-        "created_at": "2026-12-20T00:26:05Z",
-        "updated_at": "2026-12-20T00:36:03Z",
-        "run_started_at": "2026-12-20T00:26:05Z",
-        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230",
+        "run_number": 429,
+        "created_at": "2026-12-21T00:31:01Z",
+        "updated_at": "2026-12-21T00:42:07Z",
+        "run_started_at": "2026-12-21T00:31:01Z",
+        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860",
         "jobs": [
+          {
+            "name": "Unit tests / unit-test (amd64, ubuntu-24.04)",
+            "conclusion": "success",
+            "duration_sec": 56,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156450692962"
+          },
           {
             "name": "Unit tests / unit-test (arm64, ubuntu-24.04-arm)",
             "conclusion": "success",
-            "duration_sec": 49,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005729496"
+            "duration_sec": 48,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156450693352"
           },
           {
             "name": "Build / build (amd64, ubuntu-24.04)",
             "conclusion": "success",
-            "duration_sec": 54,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005729720"
-          },
-          {
-            "name": "Unit tests / unit-test (amd64, ubuntu-24.04)",
-            "conclusion": "success",
-            "duration_sec": 65,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005729750"
+            "duration_sec": 60,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156450693418"
           },
           {
             "name": "Build / build (arm64, ubuntu-24.04-arm)",
             "conclusion": "success",
-            "duration_sec": 38,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005729776"
-          },
-          {
-            "name": "urunc-deploy test / urunc-deploy (amd64, ubuntu-24.04)",
-            "conclusion": "success",
-            "duration_sec": 90,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999405"
-          },
-          {
-            "name": "Kubernetes test / Kubernetes test (amd64, ubuntu-24.04)",
-            "conclusion": "success",
-            "duration_sec": 424,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999407"
-          },
-          {
-            "name": "Kubernetes test / Kubernetes test (arm64, ubuntu-24.04-arm)",
-            "conclusion": "success",
-            "duration_sec": 424,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999417"
-          },
-          {
-            "name": "urunc-deploy test / urunc-deploy (arm64, ubuntu-24.04-arm)",
-            "conclusion": "success",
-            "duration_sec": 73,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999447"
+            "duration_sec": 51,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156450693469"
           },
           {
             "name": "E2E test / VM test (ubuntu-24.04, test_crictl)",
             "conclusion": "success",
-            "duration_sec": 249,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999476"
+            "duration_sec": 258,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043822"
           },
           {
-            "name": "E2E test / VM test (ubuntu-24.04, test_nerdctl)",
+            "name": "Kubernetes test / Kubernetes test (amd64, ubuntu-24.04)",
             "conclusion": "success",
-            "duration_sec": 539,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999480"
+            "duration_sec": 419,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043838"
           },
           {
-            "name": "E2E test / VM test (ubuntu-24.04-arm, test_nerdctl)",
+            "name": "urunc-deploy test / urunc-deploy (amd64, ubuntu-24.04)",
             "conclusion": "success",
-            "duration_sec": 299,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999497"
+            "duration_sec": 96,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043856"
           },
           {
             "name": "E2E test / VM test (ubuntu-24.04-arm, test_crictl)",
             "conclusion": "success",
-            "duration_sec": 151,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999507"
+            "duration_sec": 164,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043882"
           },
           {
-            "name": "E2E test / VM test (ubuntu-24.04-arm, test_ctr)",
+            "name": "E2E test / VM test (ubuntu-24.04, test_nerdctl)",
             "conclusion": "success",
-            "duration_sec": 214,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999515"
+            "duration_sec": 600,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043883"
           },
           {
-            "name": "E2E test / VM test (ubuntu-24.04, test_docker)",
+            "name": "Kubernetes test / Kubernetes test (arm64, ubuntu-24.04-arm)",
             "conclusion": "success",
-            "duration_sec": 309,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999518"
-          },
-          {
-            "name": "E2E test / VM test (ubuntu-24.04, test_ctr)",
-            "conclusion": "success",
-            "duration_sec": 268,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999524"
+            "duration_sec": 417,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043901"
           },
           {
             "name": "E2E test / VM test (ubuntu-24.04-arm, test_docker)",
             "conclusion": "success",
-            "duration_sec": 221,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50559232230/job/156005999620"
+            "duration_sec": 205,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043919"
+          },
+          {
+            "name": "E2E test / VM test (ubuntu-24.04-arm, test_ctr)",
+            "conclusion": "success",
+            "duration_sec": 199,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043931"
+          },
+          {
+            "name": "E2E test / VM test (ubuntu-24.04, test_ctr)",
+            "conclusion": "success",
+            "duration_sec": 244,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043945"
+          },
+          {
+            "name": "E2E test / VM test (ubuntu-24.04, test_docker)",
+            "conclusion": "success",
+            "duration_sec": 326,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043959"
+          },
+          {
+            "name": "E2E test / VM test (ubuntu-24.04-arm, test_nerdctl)",
+            "conclusion": "success",
+            "duration_sec": 315,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451044000"
+          },
+          {
+            "name": "urunc-deploy test / urunc-deploy (arm64, ubuntu-24.04-arm)",
+            "conclusion": "success",
+            "duration_sec": 77,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451044202"
           }
         ],
         "run_attempt": 1
       },
       "recent_runs": [
+        {
+          "id": 50701345860,
+          "name": "urunc CI (nightly)",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 429,
+          "created_at": "2026-12-21T00:31:01Z",
+          "updated_at": "2026-12-21T00:42:07Z",
+          "run_started_at": "2026-12-21T00:31:01Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860",
+          "jobs": [
+            {
+              "name": "Unit tests / unit-test (amd64, ubuntu-24.04)",
+              "conclusion": "success",
+              "duration_sec": 56,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156450692962"
+            },
+            {
+              "name": "Unit tests / unit-test (arm64, ubuntu-24.04-arm)",
+              "conclusion": "success",
+              "duration_sec": 48,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156450693352"
+            },
+            {
+              "name": "Build / build (amd64, ubuntu-24.04)",
+              "conclusion": "success",
+              "duration_sec": 60,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156450693418"
+            },
+            {
+              "name": "Build / build (arm64, ubuntu-24.04-arm)",
+              "conclusion": "success",
+              "duration_sec": 51,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156450693469"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04, test_crictl)",
+              "conclusion": "success",
+              "duration_sec": 258,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043822"
+            },
+            {
+              "name": "Kubernetes test / Kubernetes test (amd64, ubuntu-24.04)",
+              "conclusion": "success",
+              "duration_sec": 419,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043838"
+            },
+            {
+              "name": "urunc-deploy test / urunc-deploy (amd64, ubuntu-24.04)",
+              "conclusion": "success",
+              "duration_sec": 96,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043856"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04-arm, test_crictl)",
+              "conclusion": "success",
+              "duration_sec": 164,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043882"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04, test_nerdctl)",
+              "conclusion": "success",
+              "duration_sec": 600,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043883"
+            },
+            {
+              "name": "Kubernetes test / Kubernetes test (arm64, ubuntu-24.04-arm)",
+              "conclusion": "success",
+              "duration_sec": 417,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043901"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04-arm, test_docker)",
+              "conclusion": "success",
+              "duration_sec": 205,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043919"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04-arm, test_ctr)",
+              "conclusion": "success",
+              "duration_sec": 199,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043931"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04, test_ctr)",
+              "conclusion": "success",
+              "duration_sec": 244,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043945"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04, test_docker)",
+              "conclusion": "success",
+              "duration_sec": 326,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451043959"
+            },
+            {
+              "name": "E2E test / VM test (ubuntu-24.04-arm, test_nerdctl)",
+              "conclusion": "success",
+              "duration_sec": 315,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451044000"
+            },
+            {
+              "name": "urunc-deploy test / urunc-deploy (arm64, ubuntu-24.04-arm)",
+              "conclusion": "success",
+              "duration_sec": 77,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50701345860/job/156451044202"
+            }
+          ],
+          "run_attempt": 1
+        },
         {
           "id": 50559232230,
           "name": "urunc CI (nightly)",
@@ -4167,126 +4277,6 @@
             }
           ],
           "run_attempt": 1
-        },
-        {
-          "id": 46547316695,
-          "name": "urunc CI (nightly)",
-          "status": "completed",
-          "conclusion": "failure",
-          "run_number": 409,
-          "created_at": "2026-12-01T00:41:53Z",
-          "updated_at": "2026-12-01T00:49:53Z",
-          "run_started_at": "2026-12-01T00:41:53Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695",
-          "jobs": [
-            {
-              "name": "Build / build (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 51,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301371074"
-            },
-            {
-              "name": "Unit tests / unit-test (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 46,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301371233"
-            },
-            {
-              "name": "Unit tests / unit-test (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 48,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301371259"
-            },
-            {
-              "name": "Build / build (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 54,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301371299"
-            },
-            {
-              "name": "urunc-deploy test / urunc-deploy (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 77,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301802300"
-            },
-            {
-              "name": "Kubernetes test / Kubernetes test (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 418,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301802406"
-            },
-            {
-              "name": "urunc-deploy test / urunc-deploy (amd64, ubuntu-24.04)",
-              "conclusion": "success",
-              "duration_sec": 88,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301802434"
-            },
-            {
-              "name": "Kubernetes test / Kubernetes test (arm64, ubuntu-24.04-arm)",
-              "conclusion": "success",
-              "duration_sec": 419,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301802458"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04-arm, test_ctr)",
-              "conclusion": "cancelled",
-              "duration_sec": 44,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301802560"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04, test_ctr)",
-              "conclusion": "cancelled",
-              "duration_sec": 47,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301802602"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04-arm, test_nerdctl)",
-              "conclusion": "cancelled",
-              "duration_sec": 43,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301802615"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04, test_crictl)",
-              "conclusion": "cancelled",
-              "duration_sec": 46,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301802618"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04, test_nerdctl)",
-              "conclusion": "cancelled",
-              "duration_sec": 56,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301802637"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04-arm, test_docker)",
-              "conclusion": "cancelled",
-              "duration_sec": 43,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301802638"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04-arm, test_crictl)",
-              "conclusion": "cancelled",
-              "duration_sec": 44,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301802681"
-            },
-            {
-              "name": "E2E test / VM test (ubuntu-24.04, test_docker)",
-              "conclusion": "failure",
-              "duration_sec": 42,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301802725"
-            }
-          ],
-          "failed_jobs": [
-            {
-              "id": 142301802725,
-              "name": "E2E test / VM test (ubuntu-24.04, test_docker)",
-              "conclusion": "failure",
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46547316695/job/142301802725",
-              "log_snippet": "[Test Failure] — 3 signal(s) found\n────────────────────────────────────────────────\n-\u003e Test Failure\n  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n  gzip: stdin: unexpected end of file\n-\u003e Build Failure\n  ##[error]Process completed with exit code 2.",
-              "raw_log": "total 95100\n-rwxr-xr-x+ 1 root root  4936400 Nov  3 11:09 cloud-hypervisor\n-rwxr-xr-x+ 1 root root  2867600 Nov  3 11:09 firecracker\n-rwxr-xr-x+ 1 root root 11429448 Nov  3 11:09 hluk\n-rwxr-xr-x+ 1 root root 72171064 Nov  3 11:08 qemu-system-x86_64\n-rwxr-xr-x+ 1 root root  1381400 Nov  3 11:09 solo5-hvt\n-rwxr-xr-x+ 1 root root  1241024 Nov  3 11:09 solo5-spt\n-rwxr-xr-x+ 1 root root  3339872 Nov  3 11:09 virtiofsd\n##[group]Run SAFE_FC=\"${FC_FREEBSD_VERSION}\"\nSAFE_FC=\"${FC_FREEBSD_VERSION}\"\nARCH=\"$(uname -m)\"\nrelease_url=\"https://github.com/firecracker-microvm/firecracker/releases\"\ncurl -fL \"${release_url}/download/${SAFE_FC}/firecracker-${SAFE_FC}-${ARCH}.tgz\" | tar -xz\nsudo mv \"release-${SAFE_FC}-${ARCH}/firecracker-${SAFE_FC}-${ARCH}\" /usr/local/bin/firecracker-freebsd\nrm -fr \"release-${SAFE_FC}-${ARCH}\"\nshell: /usr/bin/bash -e {0}\nenv:\nRUNC_VERSION: 1.3.0\nCONTAINERD_VERSION: 2.3.7\nCNI_VERSION: 1.7.1\nNERDCTL_VERSION: 2.1.3\nCRICTL_VERSION: v1.30.0\nARCH: amd64\nGOTOOLCHAIN: local\nFC_FREEBSD_VERSION: v1.16.1\n##[endgroup]\n% Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\nDload  Upload   Total   Spent    Left  Speed\n2026-12-01T00:43:30.2628835Z\n0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n2026-12-01T00:43:30.3595640Z\n0   431    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (22) The requested URL returned error: 618\n2026-12-01T00:43:30.3620080Z\ngzip: stdin: unexpected end of file\ntar: Child returned status 1\ntar: Error is not recoverable: exiting now\n##[error]Process completed with exit code 2."
-            }
-          ],
-          "run_attempt": 1
         }
       ]
     },
@@ -5113,43 +5103,69 @@
       "total_runs": 20,
       "failed_runs": 0,
       "failure_rate": 0,
-      "avg_duration_secs": 64.05,
+      "avg_duration_secs": 59.6,
       "weather_history": [
         "success",
+        "action_required",
+        "action_required",
+        "action_required",
+        "action_required",
         "success",
-        "action_required",
-        "action_required",
-        "action_required",
-        "action_required",
         "success"
       ],
       "last_run": {
-        "id": 50689073121,
+        "id": 50698288051,
         "name": "CodeQL",
         "status": "completed",
         "conclusion": "success",
-        "run_number": 2490,
-        "created_at": "2026-12-20T22:32:31Z",
-        "updated_at": "2026-12-20T22:34:30Z",
-        "run_started_at": "2026-12-20T22:32:31Z",
-        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689073121",
+        "run_number": 2491,
+        "created_at": "2026-12-21T00:03:18Z",
+        "updated_at": "2026-12-21T00:04:50Z",
+        "run_started_at": "2026-12-21T00:03:18Z",
+        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698288051",
         "jobs": [
-          {
-            "name": "Analyze (go)",
-            "conclusion": "success",
-            "duration_sec": 115,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689073121/job/156411832436"
-          },
           {
             "name": "Analyze (python)",
             "conclusion": "success",
             "duration_sec": 51,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50689073121/job/156411832703"
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698288051/job/156441057006"
+          },
+          {
+            "name": "Analyze (go)",
+            "conclusion": "success",
+            "duration_sec": 88,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698288051/job/156441057247"
           }
         ],
         "run_attempt": 1
       },
       "recent_runs": [
+        {
+          "id": 50698288051,
+          "name": "CodeQL",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 2491,
+          "created_at": "2026-12-21T00:03:18Z",
+          "updated_at": "2026-12-21T00:04:50Z",
+          "run_started_at": "2026-12-21T00:03:18Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698288051",
+          "jobs": [
+            {
+              "name": "Analyze (python)",
+              "conclusion": "success",
+              "duration_sec": 51,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698288051/job/156441057006"
+            },
+            {
+              "name": "Analyze (go)",
+              "conclusion": "success",
+              "duration_sec": 88,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698288051/job/156441057247"
+            }
+          ],
+          "run_attempt": 1
+        },
         {
           "id": 50689073121,
           "name": "CodeQL",
@@ -5486,32 +5502,6 @@
               "conclusion": "success",
               "duration_sec": 67,
               "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50108529540/job/154498936571"
-            }
-          ],
-          "run_attempt": 1
-        },
-        {
-          "id": 50105102891,
-          "name": "CodeQL",
-          "status": "completed",
-          "conclusion": "success",
-          "run_number": 2471,
-          "created_at": "2026-12-17T16:46:08Z",
-          "updated_at": "2026-12-17T16:49:09Z",
-          "run_started_at": "2026-12-17T16:46:08Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105102891",
-          "jobs": [
-            {
-              "name": "Analyze (go)",
-              "conclusion": "success",
-              "duration_sec": 175,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105102891/job/154486768236"
-            },
-            {
-              "name": "Analyze (python)",
-              "conclusion": "success",
-              "duration_sec": 58,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50105102891/job/154486768883"
             }
           ],
           "run_attempt": 1
@@ -8346,7 +8336,7 @@
       "total_runs": 20,
       "failed_runs": 0,
       "failure_rate": 0,
-      "avg_duration_secs": 27.2,
+      "avg_duration_secs": 27.05,
       "weather_history": [
         "success",
         "success",
@@ -8357,26 +8347,46 @@
         "success"
       ],
       "last_run": {
-        "id": 50557159177,
+        "id": 50698333318,
         "name": "Automatically close stale PRs",
         "status": "completed",
         "conclusion": "success",
-        "run_number": 651,
-        "created_at": "2026-12-20T00:03:50Z",
-        "updated_at": "2026-12-20T00:04:19Z",
-        "run_started_at": "2026-12-20T00:03:50Z",
-        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50557159177",
+        "run_number": 652,
+        "created_at": "2026-12-21T00:03:45Z",
+        "updated_at": "2026-12-21T00:04:10Z",
+        "run_started_at": "2026-12-21T00:03:45Z",
+        "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698333318",
         "jobs": [
           {
             "name": "stale",
             "conclusion": "success",
-            "duration_sec": 26,
-            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50557159177/job/155999058148"
+            "duration_sec": 23,
+            "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698333318/job/156441202505"
           }
         ],
         "run_attempt": 1
       },
       "recent_runs": [
+        {
+          "id": 50698333318,
+          "name": "Automatically close stale PRs",
+          "status": "completed",
+          "conclusion": "success",
+          "run_number": 652,
+          "created_at": "2026-12-21T00:03:45Z",
+          "updated_at": "2026-12-21T00:04:10Z",
+          "run_started_at": "2026-12-21T00:03:45Z",
+          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698333318",
+          "jobs": [
+            {
+              "name": "stale",
+              "conclusion": "success",
+              "duration_sec": 23,
+              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/50698333318/job/156441202505"
+            }
+          ],
+          "run_attempt": 1
+        },
         {
           "id": 50557159177,
           "name": "Automatically close stale PRs",
@@ -8753,26 +8763,6 @@
               "conclusion": "success",
               "duration_sec": 30,
               "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46775604135/job/143100133460"
-            }
-          ],
-          "run_attempt": 1
-        },
-        {
-          "id": 46542321297,
-          "name": "Automatically close stale PRs",
-          "status": "completed",
-          "conclusion": "success",
-          "run_number": 632,
-          "created_at": "2026-12-01T00:05:55Z",
-          "updated_at": "2026-12-01T00:06:23Z",
-          "run_started_at": "2026-12-01T00:05:55Z",
-          "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46542321297",
-          "jobs": [
-            {
-              "name": "stale",
-              "conclusion": "success",
-              "duration_sec": 25,
-              "html_url": "https://github.com/urunc-dev/urunc/actions/runs/46542321297/job/142283936163"
             }
           ],
           "run_attempt": 1
